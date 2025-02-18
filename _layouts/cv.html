@@ -3,36 +3,51 @@
 <head>
   <meta charset="utf-8" />
   <title>{% if page.title %}{{ page.title }} | {% endif %}CV</title>
-  <link id="screen-style" href="{{ site.baseurl }}/media/{{ site.style }}-screen.css" rel="stylesheet" media="screen">
-  <link id="print-style" href="{{ site.baseurl }}/media/{{ site.style }}-print.css" rel="stylesheet" media="print">
+  <link id="screen-style" href="{{ site.baseurl }}/media/{{ site.style }}-screen.css" type="text/css" rel="stylesheet" media="screen">
+  <link id="print-style" href="{{ site.baseurl }}/media/{{ site.style }}-print.css" type="text/css" rel="stylesheet" media="print">
 </head>
 <body>
-  <div id="style-switcher">
-    <label for="style-select">Choose a style:</label>
-    <select id="style-select">
-      {% for style in site.data.styles %}
-        <option value="{{ style.identifier }}" {% if site.style == style.identifier %}selected{% endif %}>
-          {{ style.name }}
-        </option>
-      {% endfor %}
-    </select>
-    <a href="{{ site.baseurl }}/print.html">Switch to Print View</a>
+  <!-- Interactive section: will be hidden in print-only mode -->
+  <div id="interactive-wrapper">
+    <div id="style-switcher">
+      <label for="style-select">Choose a style:</label>
+      <select id="style-select">
+        {% for style in site.data.styles %}
+          <option value="{{ style.identifier }}" {% if site.style == style.identifier %}selected{% endif %}>
+            {{ style.name }}
+          </option>
+        {% endfor %}
+      </select>
+    </div>
   </div>
+
+  <!-- Main content -->
   <div id="main">
     <div id="content">
       {{ content }}
     </div>
   </div>
+
   <script>
+    // Check if the URL contains the query parameter "print-only"
+    if (window.location.search.indexOf("print-only") > -1) {
+      // Hide the interactive parts
+      var interactiveWrapper = document.getElementById("interactive-wrapper");
+      if (interactiveWrapper) {
+        interactiveWrapper.style.display = "none";
+      }
+    }
+
+    // Style switcher functionality
     document.getElementById('style-select').addEventListener('change', function() {
       var selectedStyle = this.value;
       document.getElementById('screen-style').setAttribute('href', '{{ site.baseurl }}/media/' + selectedStyle + '-screen.css');
       document.getElementById('print-style').setAttribute('href', '{{ site.baseurl }}/media/' + selectedStyle + '-print.css');
-      // Optionally, save the selected style in localStorage
+      // Optionally save the user’s selection in localStorage
       localStorage.setItem('selectedStyle', selectedStyle);
     });
 
-    // On page load, check for a saved style preference
+    // On page load, load a saved style if available
     document.addEventListener('DOMContentLoaded', function() {
       var savedStyle = localStorage.getItem('selectedStyle');
       if (savedStyle) {
