@@ -1,0 +1,125 @@
+/* Violet Evergarden Themed Screen Stylesheet */
+
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: 'Avenir', 'Verdana', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: #f5f5f5; /* Light gray background for comfort */
+    color: #2c3e50; /* Dark slate gray text for readability */
+    padding: 20px;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Georgia', serif;
+    color: #4A9D85; /* Soft teal reminiscent of Violet Evergarden's aesthetic */
+    margin-bottom: 0.5em;
+}
+
+h1 {
+    font-size: 2.5em;
+    border-bottom: 2px solid #4A9D85;
+    padding-bottom: 0.3em;
+}
+
+h2 {
+    font-size: 2em;
+    border-bottom: 1px solid #4A9D85;
+    padding-bottom: 0.2em;
+}
+
+h3 {
+    font-size: 1.75em;
+}
+
+h4, h5, h6 {
+    font-size: 1.5em;
+}
+
+/* Paragraphs */
+p {
+    margin-bottom: 1em;
+    text-align: justify;
+}
+
+/* Links */
+a {
+    color: #2980b9; /* Calming blue for links */
+    text-decoration: none;
+}
+
+a:hover, a:focus {
+    text-decoration: underline;
+}
+
+/* Lists */
+ul, ol {
+    margin-left: 1.5em;
+    margin-bottom: 1em;
+}
+
+li {
+    margin-bottom: 0.5em;
+}
+
+/* Blockquotes */
+blockquote {
+    margin: 1.5em;
+    padding: 0.5em 1em;
+    border-left: 4px solid #4A9D85;
+    background: #e8f6f3; /* Very light teal background */
+    font-style: italic;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1em;
+}
+
+th, td {
+    padding: 0.75em;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #4A9D85;
+    color: #fff;
+    text-align: left;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 1em;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    h2 {
+        font-size: 1.75em;
+    }
+
+    h3 {
+        font-size: 1.5em;
+    }
+}
