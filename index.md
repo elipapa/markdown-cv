@@ -1,6 +1,7 @@
 ---
 layout: cv
 title: Isaac Newtons's CV
+permalink: /cv/
 ---
 # ISSA MEE A MARIO
 Physicist, Mathematician, Cambridge professor.
