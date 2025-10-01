@@ -13,7 +13,9 @@ Staff Data Engineer.
 
 ## About me
 
-I am very passionate about software development. Always looking for different ways of implementing solutions to solve problems in an efficient way. Team oriented and challenge lover.
+I have about 13 years of experience in software development focused mostly on Back-end, data platform and infrastructure solutions.
+
+I am a very curious, goal oriented, and team player person. When it comes to solving different challenges I look for different ways of solving the issue, thinking in the most cost saving and performant way as possible.
 
 ## Work Experience
 ### **Bitvavo** `January 2025 - Today`
@@ -22,7 +24,12 @@ Amsterdam, The Netherlands
 ```
 _Staff data engineer_<br><br>
 
-Work alongside other staff engineers in the company to bring high impact projects to the Platform domain. Currently we are working on creating different guardrails to use kafka connectors in a simplified way for all the 100 different engineers around the company. This implies to do bigger migrations on usage patterns, automated checks on deployment configurations and introduce standardize observability around the solution.
+Work alongside other staff engineers in the company and specially in the platform domain to lead and develop high impact projects.<br>
+
+Projects:
+
+- Develop a platform to move data in/out kafka in an easier way by implementing Kafka Connect, using customized Helm Charts with observability through Prometheus and Grafana. This project brought a standardized way of deploying Kafka connectors to more than 130 engineers around Bitvavo.
+- Create standards and guardrails around our Developer portal and Kafka to allow the storage of metadata and increase the visibility and discoverability of data in Kafka.
 
 ### **Bitvavo** `January 2022 - December 2024`
 ```
@@ -30,9 +37,13 @@ Amsterdam, The Netherlands
 ```
 _Senior Data engineer, Tech Lead_<br><br>
 
-Create a data platform with capabilities of querying data in real time. Create pipelines, ingest data, processing, and cataloging data for its future usage. Schedule processes using Apache Airflow. Data process using Kafka Streams (Kotlin). Make our tooling available through Kubernetes and Terraform. Lead a team of 3 people and be the point of contact for the Engineering part of the Data & Analytics team of the company.
+Technically lead a team of 3 people by mentoring engineerings, leading projects, design solutions and do stakeholders management.<br>
 
-Migrate from Google BigQuery to Snowflake with 0 downtime on our processes.
+Projects:
+
+- Create the first data platform of the company by creating all the infrastructure surrounding Kafka, Bigquery, Airflow, DBT, and Looker.
+- Add capabilities of querying data in real time to our data platform
+- Consolidate our Data platform in AWS by migrating away from BigQuery data warehouse to Snowflake with 0 downtime on our production processes.
 
 ### **Mendix** `May 2021 - December 2021`
 ```
@@ -40,7 +51,12 @@ Rotterdam, The Netherlands
 ```
 _Data engineer and Senior Software Engineer_<br><br>
 
-Part of the internal datalake of Mendix. Creating pipelines, ingesting data, pre-processing, and cataloging data for its future usage. Some development for internal tools using Typescript, Scala, Spark and Python.
+Worked as part of the internal datalake team of Mendix, along 2 other engineers and a tech lead.<br>
+
+Projects:
+
+- Introduce the usage of Delta Lake format to our DataLake to reduce the amount of files created in the DataLake and reduce the query time of our systems by 60%
+- Develop an internal portal in Typescript to allow analysts to execute long running queries in Spark.
 
 ### **Mendix** `November 2019 - May 2021`
 ```
@@ -48,7 +64,11 @@ Rotterdam, The Netherlands
 ```
 _Kafka Microservices Engineer and Senior Software Engineer_<br><br>
 
-Working as part of the Databroker team implementing modules and microservices to simplify the usage of kafka in the platform.
+Worked as part of the Databroker team in a team of 4 people in a self-managed team. Implementing modules and microservices to simplify the usage of kafka in the platform.<br>
+
+Projects:
+
+- Add support to the Mendix platform to use Kafka Messaging and enable communication between applications in a simple way
 
 ### **Xebialabs** `May 2018 - October 2019`
 ```
@@ -56,7 +76,12 @@ Hilversum, The Netherlands
 ```
 _Senior Software Developer_<br><br>
 
-Core product fullstack development (backend focused). Development of CLI tool for the product. DevOps Pipelines, improve failure checks by 30%. Transforming products to be cloud ready.
+Joined Xebialabs to form part of the core product team for XL Release, fullstack development. Part of a self managed team of 3 people.<br>
+
+Projects:
+
+- Develop a CLI tool for XL Release in Golang to validate pipelines and improve failure checks. We reduced the amount of failing pipelines by 30%.
+- Add changes to XL Release product to make it cloud ready by creating containers and helm charts for the deployment of our product.
 
 ### **Matrix CPM Solutions** `July 2016 - April 2018`
 ```
@@ -64,7 +89,13 @@ Bogota, Colombia
 ```
 _Big Data Consultant_<br><br>
 
-Working as a big data consultant to plan, install and configure Hadoop servers and develop multiple algorithms to process data on Hadoop Clusters. ETL process using pig and Spark over Hadoop. Time decrease up to 80% in the processes of some clients. Leading team of two people.
+Worked as a big data consultant to design, plan, install and configure Hadoop servers and develop multiple algorithms to process data on Hadoop Clusters.<br>
+
+Projects:
+
+- Design, size, install, and configure a Hadoop cluster for the biggest Mobile Phone Company in Colombia.
+- Design, size, install, and configure multiple Hadoop clusters for multiple banks in Colombia.
+- Develop a project to process mobile phone companies data by using MapReduce and Spark on top of Hadoop. Create ETL process using pig and Spark over Hadoop. Time decrease up to 80% in the processes of some clients. Leading a team of two people.
 
 ### **Synergy GB** `September 2015 - September 2016`
 ```
@@ -72,7 +103,11 @@ Caracas, Venezuela. Remotely.
 ```
 _Application Engineer_<br><br>
 
-Create and maintain a layer that connects banking services (SOAP) with 3rd party apps (REST). Using Java and Scala to create all the requirements. Used Docker, Redis, Couchbase, MySQL, MongoDB, and Scala Shapeless.
+Joined of 5 people alongside the Architect Engineer of the company to develop a new product for the company.<br>
+
+Projects:
+
+- Develop an interface between banking services using SOAP interfaces and our own services. Provide a REST api ready to use by our own phone applications as a templated generic solution to be used in multiple banks. Used Docker, Redis, Couchbase, MySQL, MongoDB, Scala and Scala Shapeless during the whole development.
 
 ### **Freelance** `August 2013 - August 2015`
 ```
@@ -87,8 +122,9 @@ Development of native Android applications.
 
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | Scala | Kotlin | Java | Python | Golang | AI |
-| Docker | Kubernetes | Cloud (AWS, GCP) | Flink | Gitlab/Github CI | DBT |
-| Hadoop  | Kafka | Airflow | Spark | Terraform | DevOps |
+| Containers (Docker and Podman) | Kubernetes | Cloud (AWS, GCP) | Flink | Gitlab/Github CI | DBT |
+| Hadoop | Kafka (Confluent and Open Source) | Airflow | Spark | Terraform | DevOps |
+| ArgoCD | Istio | Infrastructure Design | System Desing | | |
 
 ## Soft Skills
 
@@ -102,7 +138,7 @@ Development of native Android applications.
 ```
 Caracas, Venezuela
 ```
-- _B. Sc. Computer Science._ 
+- _B. MSc. Computer Science. Specialization on High Performance and Distributed systems_ 
 
 ## Courses
 
@@ -163,7 +199,7 @@ Caracas, Venezuela
 
 ## Languages
 - Spanish: Native
-- English: IELTS 7/9
+- English: Professional Level. IELTS 7/9
 - Dutch: Certified A2
 
 ## Hobbies
@@ -175,6 +211,6 @@ Caracas, Venezuela
 
 <!-- ### Footer
 
-Last updated: June 2026 -->
+Last updated: October 2026 -->
 
 

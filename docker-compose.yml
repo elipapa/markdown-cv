@@ -1,4 +1,3 @@
-version: "3.9"
 services:
   jekyll:
     image: jekyll/jekyll
@@ -6,4 +5,4 @@ services:
       - ./:/srv/jekyll
     ports:
       - 4000:4000
-    command: jekyll serve 
+    command: jekyll serve
