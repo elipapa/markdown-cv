@@ -1,91 +1,65 @@
 ---
+title: "个人简历"
+date: Fri Apr 13 2026
+ draft: false
 layout: cv
-title: Isaac Newtons's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+## 个人简介
 
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-</div>
+🏫 中国矿业大学  (2017 - 2021)
 
+☎︎  18747099166
 
-## Currently
+📧  www.caiyue@qq.com
 
-Standing on the shoulders of giants
+🌐 https://github.com/cy-98
 
-### Specialized in
+## 工作经历
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+### 字节跳动 TikTok-UserGrowth
 
+#### 跨端工程搭建与性能优化 
 
-### Research interests
+推动团队接入公司最新跨端渲染框架，完成技术改造并实现显著业务收益。
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+负责脱离浏览器环境的前端工程搭建，支持对标浏览器的数据本地化、多语言等国际化功能。通过包体缩减、容器保活、数据预取、离线化等优化手段，持续提升跨端性能指标。
 
+统筹开发计划和团队协作，调动各协作团队的积极性，带领开发小组完成核心页面的框架迁移，验证了该方案的性能收益和业务价值。
 
-## Education
+持续沉淀技术文档和最佳实践，参与框架团队的技术项目，贡献 Web 同构降级方案，使工程能够同时运行在跨端容器和浏览器环境中。
 
-`1654-1660`
-__The King's School, Grantham.__
+#### 激励百元玩法支持
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+支持玩法在不同国家、不同人群灵活上线，将代码结构设计为配置层、UI 层与玩法层，通过依赖注入实现多版本多国家并行上线。
 
-- Sizar
+配置层用于适配各国本地化需求，通过代码分析识别国家配置相关的可配置变量，并将其抽离到平台级配置中。UI 层解决页面多语言、地区化等通用问题，玩法层聚焦业务逻辑的差异化实现。
 
-`1667 - death`
-__Trinity College, Cambridge__
+百元玩法以现金激励和商品激励等不同形式在发达市场和非发达市场上线，自 2022 年 3 月以来已在 10+ 个国家成功运营，成为重要的拉新冲量工具。
 
-- Fellow
+#### Inapp 自动化测试系统
 
+针对激励业务测试链路长、涉及技术广泛的特点（包括跨端、唤端、客户端容器优化），建立完整的自动化测试体系。考虑到 Inapp Web 测试案例较少、公司方案尚不成熟，从零开始构建稳定的测试框架。
 
+与 QA、Server 建立稳定的测试数据服务，包括测试数据鉴权、真实用户模拟数据和模拟账号池等服务。
 
-## Awards
+接入客户端测试工具和前端测试框架，通过真机调试进行反复测试和调研，确定框架应支持的 API 和功能。通过有效拦截率、线上事故数量、稳定性和 case 覆盖率等指标，验证了自动化测试系统的显著收益。
 
-`2012`
-President, *Royal Society*, London, UK
+### Airwallex
 
-Associate, *French Academy of Science*, Paris, France
+#### 设计系统与组件库维护
 
+重构组件库架构，推动组件在各个微前端页面的升级和应用。
 
+维护 100+ 基础组件和业务组件。一方面持续重构和优化旧有组件、产出新组件，另一方面推动单个组件在其他团队页面中的升级和迁移。建立了组件库在各团队应用情况的可视化管理，跟踪组件体积增长趋势，在定时任务中自动升级其他团队的无破坏性变更，大幅提升了组件库的可维护性和团队协作效率。
 
-## Publications
+#### 全球化日期时间工具库
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+开发全球化页面使用的日期时间处理工具库，根据不同精度需求准确处理时间和时区的展示，支持全球多地区用户的本地化需求。
 
-### Journals
+## 个人成长经历
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
-
-
+- 团队技术分享与知识传递
+- 阿里巴巴数字供应链实习经历
+- 校园社交课程表小程序开发经历
+- Raycast 开源插件贡献者
+- 开源项目代码贡献者
