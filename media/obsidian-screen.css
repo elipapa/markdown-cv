@@ -521,6 +521,105 @@ strong {
   .contact-grid { grid-template-columns: 1fr; }
 }
 
+/* Preserve the web design in PDF while adapting its density and pagination to A4. */
+@media print {
+  @page {
+    size: A4;
+    margin: 7mm;
+  }
+
+  html,
+  body,
+  body * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  html,
+  body {
+    background: #1e1e1e;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+  #main {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    box-shadow: none;
+  }
+
+  #content {
+    padding: 0 1.25em 1.25em;
+  }
+
+  #content > h1 {
+    margin-top: 0.75em;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid-page;
+    page-break-after: avoid;
+  }
+
+  h1 { margin-bottom: 0.35em; }
+  h2 { margin-top: 1.15em; }
+  h3 { margin-top: 0.7em; }
+  hr { margin: 1em 0; }
+  aside { margin: 0.6em 0; padding: 0.55em 0.75em; }
+  pre { margin: 0.55em 0; padding: 0.55em 0.7em; font-size: 0.76em; line-height: 1.32; }
+
+  .terminal-chrome {
+    min-height: 2em;
+    padding: 0.4em 0.75em;
+  }
+
+  .contact-panel,
+  .evidence-strip,
+  .project-card,
+  .career-entry,
+  .earlier-experience section,
+  .education-card,
+  .group,
+  .interest-grid div {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+
+  .contact-panel { margin: 0.6em 0; padding: 0.55em 0.75em; }
+  .contact-grid { gap: 0.35em 0.8em; }
+  .evidence-strip { margin: 0.7em 0; gap: 0.45em; }
+  .evidence-strip span { padding: 0.45em; }
+  .metric-note { margin: -0.35em 0 0.65em; }
+  .project-card { margin: 0.6em 0 0.8em; padding: 0.1em 0.75em 0.5em; }
+  .project-stack { margin-bottom: 0.4em; }
+  .career-timeline { margin: 0.7em 0 0.9em; }
+  .career-entry { margin-bottom: 0.55em; }
+  .career-content { padding: 0.45em 0.7em; }
+  .career-content ul { margin-top: 0.25em; }
+  .earlier-experience { gap: 0.45em; margin-bottom: 0.7em; }
+  .education-card { margin: 0.6em 0; padding: 0.65em 0.8em; }
+  .group-container { margin: 0.6em 0; }
+  .group { margin-bottom: 0.55em; padding: 0.5em 0.7em; }
+  .interest-grid { gap: 0.45em; margin: 0.6em 0; }
+  .interest-grid div { padding: 0.5em; }
+
+  .cursor {
+    animation: none;
+  }
+
+  .terminalprint {
+    display: none;
+  }
+}
+
 @keyframes blink {
   50% {
     opacity: 0;
