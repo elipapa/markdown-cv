@@ -530,6 +530,7 @@ strong {
   @page {
     size: A4;
     margin: 10mm;
+    background: #1e1e1e;
   }
 
   html,
