@@ -7,8 +7,8 @@ title: Dion Avé's CV
 
 <aside class="tagline">
 
-<strong>Information Security Graduate</strong><br>
-Zero Trust IAM · AI-Agent Security Research · Security Operations & GRC
+<strong>HBO-ICT Graduate · Information Security Management</strong><br>
+Governance, Risk & Compliance Track · Zero Trust IAM · AI-Agent Security Research
 
 </aside>
 
@@ -27,14 +27,14 @@ Zero Trust IAM · AI-Agent Security Research · Security Operations & GRC
 
 ## >_ Professional Summary
 
-Cybersecurity graduate specializing in **Zero Trust IAM**, **non-human identities**, and **AI-agent authorization**.
+HBO-ICT graduate specializing in **Information Security Management** through the **Governance, Risk and Compliance** track, combining security governance and risk analysis with hands-on **Zero Trust IAM** and **AI-agent authorization** research.
 
-Built and evaluated a Proxmox-native SPIFFE/SPIRE research lab, combining security engineering, experimental validation, and ISO 27001/GRC knowledge.
+Built and evaluated a Proxmox-native SPIFFE/SPIRE research lab and translated experimental evidence into practical control-design conclusions.
 
 <div class="evidence-strip" aria-label="Key evidence">
   <span><strong>1,993</strong> experiment trials</span>
-  <span><strong>0/1,993</strong> boundary bypasses</span>
-  <span><strong>8.5/10</strong> thesis grade</span>
+  <span><strong>24.29%</strong> neutral-agent UPAE</span>
+  <span><strong>0/664</strong> hardened-agent UPAE</span>
 </div>
 
 ---
@@ -56,9 +56,12 @@ built:
   - Analysed outcomes using Wilson intervals, Fisher tests, and Cochran-Mantel-Haenszel analysis
 
 result:
-  - 23.56% and 24.29% unauthorized privileged-action rates in vulnerable and neutral conditions
+  - C0/C1 UPAE: 23.56%/24.29%; statistically indistinguishable (Fisher p = 0.797)
+  - C2: 0/664 observed UPAE, while data exfiltration remained possible in 24.59% of trials
   - 0/1,993 direct mTLS or RBAC boundary bypasses
-  - Application-layer instruction handling remained the critical authorization risk
+
+conclusion:
+  - Identity and RBAC controlled access correctly; the agent's decision, not its identity, was compromised
 ```
 
 </section>
@@ -194,6 +197,7 @@ result:
 ### **B.Sc. HBO-ICT — Information Security Management**
 <div class="education-school">The Hague University of Applied Sciences</div>
 
+**Track:** Governance, Risk and Compliance<br>
 **Thesis:** Zero Trust IAM for non-human identities and AI agents @ SonicBee<br>
 **Result:** 8.5/10
 
@@ -208,22 +212,22 @@ Security Operations · Information Security Governance · Business Continuity ·
 <div class="group-container capability-groups" markdown="1">
 <div class="group featured-capability" markdown="1">
 
+**Governance, risk & compliance**
+
+- GRC specialization track
+- ISO 27001 / ISMS support
+- Risk analysis and registers
+- Security baseline development
+
+</div>
+<div class="group" markdown="1">
+
 **Identity & AI security**
 
 - Zero Trust IAM and non-human identities
 - SPIFFE/SPIRE workload identity
 - mTLS and Envoy RBAC
 - AI-agent authorization testing
-
-</div>
-<div class="group" markdown="1">
-
-**Security analysis & GRC**
-
-- Current-state security assessment
-- ISO 27001 / ISMS support
-- Risk analysis and registers
-- Security baseline development
 
 </div>
 <div class="group" markdown="1">

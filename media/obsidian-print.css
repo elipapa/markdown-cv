@@ -1,6 +1,6 @@
 @page {
   size: A4;
-  margin: 9mm;
+  margin: 8mm;
 }
 
 html {
@@ -11,8 +11,8 @@ body {
   background: #ffffff;
   color: #1f2933;
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 8.7pt;
-  line-height: 1.32;
+  font-size: 8.4pt;
+  line-height: 1.28;
   margin: 0;
   padding: 0;
 }
@@ -305,8 +305,8 @@ pre {
   background: #f8fafc;
   color: #111827;
   border: 1px solid #d1d5db;
-  font-size: 7.4pt;
-  line-height: 1.22;
+  font-size: 7.1pt;
+  line-height: 1.18;
   padding: 0.45em 0.6em;
   margin: 0.45em 0 0.75em 0;
 
