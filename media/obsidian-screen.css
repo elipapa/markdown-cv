@@ -186,18 +186,112 @@ aside p {
   font-size: 1.15em;
 }
 
-.experience-entry {
-  margin: 1.1em 0;
-  padding: 0.1em 1em 0.5em;
-  border-left: 2px solid #333;
+.career-timeline {
+  position: relative;
+  margin: 1.2em 0 1.6em;
 }
 
-.experience-entry h3 {
-  margin-top: 0.7em;
+.career-timeline::before {
+  position: absolute;
+  top: 0.5em;
+  bottom: 0.5em;
+  left: 8.45em;
+  width: 1px;
+  background: #3a3a3a;
+  content: "";
 }
 
-.experience-entry ul {
-  margin-top: 0.5em;
+.career-entry {
+  position: relative;
+  display: grid;
+  grid-template-columns: 7.2em minmax(0, 1fr);
+  gap: 2.4em;
+  margin: 0 0 1.1em;
+}
+
+.career-entry::before {
+  position: absolute;
+  top: 1.1em;
+  left: 8.18em;
+  width: 0.55em;
+  height: 0.55em;
+  background: #1e1e1e;
+  border: 2px solid #569cd6;
+  border-radius: 50%;
+  content: "";
+}
+
+.career-date {
+  padding-top: 0.9em;
+  color: #b5cea8;
+  font-size: 0.78em;
+  text-align: right;
+}
+
+.career-content {
+  padding: 0.75em 1em 0.7em;
+  background: #202020;
+  border: 1px solid #303030;
+  border-radius: 4px;
+}
+
+.career-entry.featured .career-content {
+  border-left: 3px solid #569cd6;
+}
+
+.career-entry.supporting .career-content {
+  background: transparent;
+  border-style: dashed;
+}
+
+.career-content h3 {
+  margin: 0;
+  color: #d4d4d4;
+  font-size: 1.05em;
+}
+
+.career-company {
+  margin: 0.15em 0 0.45em;
+  color: #4fc1ff;
+  font-weight: 600;
+}
+
+.career-content ul {
+  margin: 0.45em 0 0.2em;
+}
+
+.career-impact {
+  display: inline-block;
+  margin-top: 0.45em;
+  padding: 0.25em 0.5em;
+  color: #b5cea8;
+  background: #1b1b1b;
+  border-radius: 3px;
+  font-size: 0.82em;
+}
+
+.earlier-experience {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75em;
+  margin: 0.7em 0 1.3em;
+}
+
+.earlier-experience section {
+  padding: 0.7em 0.8em;
+  background: #1b1b1b;
+  border: 1px solid #303030;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+
+.earlier-experience p {
+  margin: 0 0 0.45em;
+}
+
+.earlier-experience ul {
+  margin: 0;
+  padding-left: 1.25em;
 }
 
 em {
@@ -368,7 +462,12 @@ strong {
   .terminal-title { visibility: hidden; }
   .evidence-strip { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; gap: 0.55em; }
-  .experience-entry { padding-left: 0.7em; }
+  .career-timeline::before { left: 0.25em; }
+  .career-entry { display: block; padding-left: 1.3em; }
+  .career-entry::before { top: 0.45em; left: 0; }
+  .career-date { padding: 0 0 0.35em; text-align: left; }
+  .career-content { padding: 0.7em; }
+  .earlier-experience { grid-template-columns: 1fr; }
   pre { padding: 0.65em; font-size: 0.78em; }
 }
 
