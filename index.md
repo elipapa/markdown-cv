@@ -56,9 +56,14 @@ result:
 
 ### **HomeLab & Personal Security Research**
 
-- Operate a self-directed lab for secure AI development, web hosting, defensive experimentation, and systems learning.
-- Test network segmentation, hardening, monitoring, automation, and penetration-testing workflows.
-- Use Proxmox, OPNsense, Linux, IoT, and home-automation projects to build practical systems intuition.
+```yaml
+dion@resume:~/projects$ ./homelab.sh --info
+
+homelab:
+  - Operate a self-directed lab for secure AI development, web hosting, defensive experimentation, and systems learning
+  - Test network segmentation, hardening, monitoring, automation, and penetration-testing workflows
+  - Use Proxmox, OPNsense, Linux, IoT, and home-automation projects to build practical systems intuition
+```
 
 ---
 
