@@ -149,17 +149,35 @@ aside p {
   margin: 0;
 }
 
-.contact-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.2em 0.8em;
+.contact-panel {
   margin: 0.35em 0 0.6em;
+  padding: 0.35em 0.5em;
+  background: #f8fafc;
+  border: 1px solid #d1d5db;
   font-size: 8.2pt;
 }
 
-.contact-links a,
-.contact-links span {
-  white-space: nowrap;
+.contact-command {
+  display: none;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.15em 0.8em;
+}
+
+.contact-grid span {
+  display: inline;
+  margin-right: 0.35em;
+  color: #1f4e79;
+  font-weight: 700;
+}
+
+.contact-grid a,
+.contact-grid strong {
+  color: #111827;
+  font-weight: 400;
 }
 
 .evidence-strip {

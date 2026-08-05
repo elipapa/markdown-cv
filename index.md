@@ -11,15 +11,17 @@ Information Security Graduate | Zero Trust IAM & AI-Agent Security Research | Se
 
 </aside>
 
-<nav class="contact-links" aria-label="Contact details">
-  <a href="mailto:redacted">Email</a>
-  <a href="tel:+316redacted">+31 (0)6 redacted</a>
-  <a href="https://linkedin.com/in/dion-ave">LinkedIn</a>
-  <a href="https://github.com/dionoss">GitHub</a>
-  <a href="https://dionave.dev">dionave.dev</a>
-  <a href="https://cv.dionave.dev">CV</a>
-  <span>Hoogwoud, NL</span>
-</nav>
+<section class="contact-panel" aria-label="Contact details">
+  <div class="contact-command">dion@resume:~$ contact --compact</div>
+  <div class="contact-grid">
+    <div><span>Email</span>{% if site.contact.email_href %}<a href="mailto:{{ site.contact.email_href }}">{{ site.contact.email }}</a>{% else %}<strong>{{ site.contact.email }}</strong>{% endif %}</div>
+    <div><span>Phone</span>{% if site.contact.phone_href %}<a href="tel:{{ site.contact.phone_href }}">{{ site.contact.phone }}</a>{% else %}<strong>{{ site.contact.phone }}</strong>{% endif %}</div>
+    <div><span>Location</span><strong>Hoogwoud, NL</strong></div>
+    <div><span>LinkedIn</span><a href="https://linkedin.com/in/dion-ave">linkedin.com/in/dion-ave</a></div>
+    <div><span>GitHub</span><a href="https://github.com/dionoss">github.com/dionoss</a></div>
+    <div><span>Web</span><a href="https://dionave.dev">dionave.dev</a></div>
+  </div>
+</section>
 
 ---
 

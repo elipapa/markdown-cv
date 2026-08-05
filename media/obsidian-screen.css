@@ -124,17 +124,44 @@ aside p {
   font-size: 0.95em;
 }
 
-.contact-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45em 1em;
+.contact-panel {
   margin: 1em 0;
+  padding: 0.8em 1em;
+  background: #1b1b1b;
+  border: 1px solid #333;
+  border-radius: 4px;
   font-size: 0.9em;
 }
 
-.contact-links a,
-.contact-links span {
-  white-space: nowrap;
+.contact-command {
+  margin-bottom: 0.7em;
+  color: #dcdcaa;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65em 1.2em;
+}
+
+.contact-grid div {
+  min-width: 0;
+}
+
+.contact-grid span {
+  display: block;
+  color: #9cdcfe;
+  font-size: 0.78em;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.contact-grid a,
+.contact-grid strong {
+  display: block;
+  overflow-wrap: anywhere;
+  color: #d4d4d4;
+  font-weight: 400;
 }
 
 .evidence-strip {
@@ -340,7 +367,7 @@ strong {
   .group-container { column-count: 1 !important; }
   .terminal-title { visibility: hidden; }
   .evidence-strip { grid-template-columns: 1fr; }
-  .contact-links { gap: 0.35em 0.8em; }
+  .contact-grid { grid-template-columns: 1fr; gap: 0.55em; }
   .experience-entry { padding-left: 0.7em; }
   pre { padding: 0.65em; font-size: 0.78em; }
 }
