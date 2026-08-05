@@ -69,19 +69,23 @@ conclusion:
 
 <section class="project-card" markdown="1">
 
-### **HomeLab & Personal Security Research**
-<div class="project-stack">Proxmox · OPNsense · Linux · Networking · IoT</div>
+### **Control Station — Governed Homelab & AI-Agent Operations**
+<div class="project-stack">Docker · Gitea · OpenBao · Python · SQLite · SOPS/age · systemd</div>
 
 ```yaml
-dion@resume:~/projects$ ./homelab.sh --info
+dion@resume:~/projects$ ./control_station.sh --info
 
-homelab:
-  - Operate a self-directed lab for secure AI development, web hosting, defensive experimentation, and systems learning
-  - Test network segmentation, hardening, monitoring, automation, and penetration-testing workflows
-  - Use Proxmox, OPNsense, Linux, IoT, and home-automation projects to build practical systems intuition
+platform:
+  - Built a Git-backed source of truth for deployed services, operational state, architecture decisions, and change evidence
+  - Operate self-hosted Gitea, OpenBao, service monitoring, backups, and a Python/SQLite agent capability registry
 
-result:
-  - Built practical intuition for operating, testing, documenting, and improving technical systems
+security:
+  - Separated non-root agent identities, sandboxed runtimes, fixed worktrees, protected PRs, and human-gated elevation
+  - Added SOPS/age secret handling, task-scoped credentials, audit telemetry, and drift detection
+
+governance:
+  - Use schema-validated architecture records, change classifications, review evidence, and recovery procedures
+  - Document unresolved risks explicitly rather than presenting the environment as fully hardened
 ```
 
 </section>
