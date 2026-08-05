@@ -7,12 +7,12 @@ title: Dion Avé's CV
 
 <aside class="tagline">
 
-Information Security Graduate | Zero Trust IAM & AI-Agent Security Research | Security Operations & GRC
+<strong>Information Security Graduate</strong><br>
+Zero Trust IAM · AI-Agent Security Research · Security Operations & GRC
 
 </aside>
 
 <section class="contact-panel" aria-label="Contact details">
-  <div class="contact-command">dion@resume:~$ contact --compact</div>
   <div class="contact-grid">
     <div><span>Email</span>{% if site.contact.email_href %}<a href="mailto:{{ site.contact.email_href }}">{{ site.contact.email }}</a>{% else %}<strong>{{ site.contact.email }}</strong>{% endif %}</div>
     <div><span>Phone</span>{% if site.contact.phone_href %}<a href="tel:{{ site.contact.phone_href }}">{{ site.contact.phone }}</a>{% else %}<strong>{{ site.contact.phone }}</strong>{% endif %}</div>
@@ -27,11 +27,13 @@ Information Security Graduate | Zero Trust IAM & AI-Agent Security Research | Se
 
 ## >_ Professional Summary
 
-Cybersecurity graduate focused on Zero Trust IAM, non-human identities, and AI-agent security. Built and evaluated a Proxmox-native SPIFFE/SPIRE research lab to test whether indirect prompt injection could make a privileged internal agent perform unauthorized backend actions. Combines hands-on security engineering with ISO 27001/GRC knowledge, technical risk assessment, and consulting-style communication.
+Cybersecurity graduate specializing in **Zero Trust IAM**, **non-human identities**, and **AI-agent authorization**.
+
+Built and evaluated a Proxmox-native SPIFFE/SPIRE research lab, combining security engineering, experimental validation, and ISO 27001/GRC knowledge.
 
 <div class="evidence-strip" aria-label="Key evidence">
   <span><strong>1,993</strong> experiment trials</span>
-  <span><strong>0</strong> direct boundary bypasses</span>
+  <span><strong>0/1,993</strong> boundary bypasses</span>
   <span><strong>8.5/10</strong> thesis grade</span>
 </div>
 
@@ -39,7 +41,10 @@ Cybersecurity graduate focused on Zero Trust IAM, non-human identities, and AI-a
 
 ## >_ Selected Technical Projects
 
+<section class="project-card featured-project" markdown="1">
+
 ### **Proxmox-native SPIRE + mTLS + Prompt-Injection Research**
+<div class="project-stack">SPIFFE/SPIRE · Envoy · mTLS · Proxmox · Statistical testing</div>
 
 ```yaml
 dion@resume:~/projects$ ./thesis_lab.sh --info
@@ -56,7 +61,12 @@ result:
   - Application-layer instruction handling remained the critical authorization risk
 ```
 
+</section>
+
+<section class="project-card" markdown="1">
+
 ### **HomeLab & Personal Security Research**
+<div class="project-stack">Proxmox · OPNsense · Linux · Networking · IoT</div>
 
 ```yaml
 dion@resume:~/projects$ ./homelab.sh --info
@@ -65,7 +75,12 @@ homelab:
   - Operate a self-directed lab for secure AI development, web hosting, defensive experimentation, and systems learning
   - Test network segmentation, hardening, monitoring, automation, and penetration-testing workflows
   - Use Proxmox, OPNsense, Linux, IoT, and home-automation projects to build practical systems intuition
+
+result:
+  - Built practical intuition for operating, testing, documenting, and improving technical systems
 ```
+
+</section>
 
 ---
 
@@ -173,17 +188,25 @@ homelab:
 
 ## >_ Education
 
-### **B.Sc. HBO-ICT Information Security Management** @ **The Hague University of Applied Sciences**
+<section class="education-card" markdown="1">
+<div class="education-year">Graduated 2026</div>
 
-- Graduated **2026**; thesis completed at SonicBee with a grade of **8.5/10**.
-- Focus areas: Security Operations, Information Security Governance, Business Continuity, Crisis Management, Human Factors, and research-platform development.
+### **B.Sc. HBO-ICT — Information Security Management**
+<div class="education-school">The Hague University of Applied Sciences</div>
+
+**Thesis:** Zero Trust IAM for non-human identities and AI agents @ SonicBee<br>
+**Result:** 8.5/10
+
+Security Operations · Information Security Governance · Business Continuity · Human Factors
+
+</section>
 
 ---
 
 ## >_ Core Capabilities
 
 <div class="group-container capability-groups" markdown="1">
-<div class="group" markdown="1">
+<div class="group featured-capability" markdown="1">
 
 **Identity & AI security**
 
@@ -191,7 +214,6 @@ homelab:
 - SPIFFE/SPIRE workload identity
 - mTLS and Envoy RBAC
 - AI-agent authorization testing
-- Indirect prompt-injection analysis
 
 </div>
 <div class="group" markdown="1">
@@ -202,18 +224,6 @@ homelab:
 - ISO 27001 / ISMS support
 - Risk analysis and registers
 - Security baseline development
-- Management-facing recommendations
-
-</div>
-<div class="group" markdown="1">
-
-**Research & validation**
-
-- Controlled experiment design
-- Authorization-boundary testing
-- Evidence and log analysis
-- Statistical interpretation
-- Reproducible documentation
 
 </div>
 <div class="group" markdown="1">
@@ -224,7 +234,16 @@ homelab:
 - Linux, Windows, and Kali Linux
 - Proxmox and OPNsense
 - Networking and segmentation
-- Web hosting and IoT
+
+</div>
+<div class="group" markdown="1">
+
+**Research & validation**
+
+- Controlled experiment design
+- Authorization-boundary testing
+- Evidence and log analysis
+- Statistical interpretation
 
 </div>
 </div>
@@ -233,7 +252,11 @@ homelab:
 
 ## >_ Interests
 
-Motorcycle building and electrical troubleshooting · Citroën 2CV restoration · Skydiving
+<div class="interest-grid">
+  <div><strong>Motorcycle building</strong><span>Electrical troubleshooting · Controlled validation</span></div>
+  <div><strong>Citroën 2CV restoration</strong><span>Long-term planning · Technical documentation</span></div>
+  <div><strong>Skydiving</strong><span>Checklist discipline · Risk awareness</span></div>
+</div>
 
 <div class="terminal"><span class="prompt">dion@resume:~$ </span><span class="cursor">█</span></div>
 
