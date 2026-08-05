@@ -71,86 +71,103 @@ homelab:
 
 ## >_ Experience
 
-<section class="experience-entry" markdown="1">
+<div class="career-timeline">
+<section class="career-entry featured" markdown="1">
+<div class="career-date">2025–2026</div>
+<div class="career-content" markdown="1">
 
-### [2025–2026] **Graduation Intern, Zero Trust IAM Research** @ **SonicBee**
+### **Graduation Intern, Zero Trust IAM Research**
+<div class="career-company">SonicBee</div>
 
 - Owned delivery of an AI-agent security research project in a professional IAM advisory environment.
 - Connected workload identity, backend authorization, intake-channel trust, and prompt injection in an applied Zero Trust model.
 - Documented how authenticated tool calls can still violate authorization when agents treat untrusted content as instructions.
-- Presented experimental evidence and recommendations to IAM consultants and academic assessors; thesis graded **8.5/10**.
 
+<div class="career-impact">1,993 trials · Thesis grade 8.5/10</div>
+
+</div>
 </section>
 
-<section class="experience-entry" markdown="1">
+<section class="career-entry featured" markdown="1">
+<div class="career-date">May 2026–Present</div>
+<div class="career-content" markdown="1">
 
-### [May 2026–Present] **Pre-launch Security Readiness Assessment** @ **GoNudge**
+### **Pre-launch Security Readiness Assessment**
+<div class="career-company">GoNudge</div>
 
 - Conducting a pre-launch assessment covering assets, data flows, IAM, Fabric/Power BI, and AI-related risks.
 - Reconstructing the current security state through interviews, evidence gathering, source notes, and decision logs.
 - Building a risk register, minimum launch baseline, and go/no-go readiness report.
-- Separating launch-critical fixes from pragmatic post-launch roadmap work.
 
+<div class="career-impact">Launch baseline · Risk register · Go/no-go evidence</div>
+
+</div>
 </section>
 
-<section class="experience-entry" markdown="1">
+<section class="career-entry" markdown="1">
+<div class="career-date">2023–2024</div>
+<div class="career-content" markdown="1">
 
-### [2026–Present] **Motorcycle Technician / Lead Builder** @ **GoNudge**
-
-- Lead practical build work for a motorcycle repair, upgrade, and customization venture.
-- Rebuilt a Yamaha XVS 1100 wiring harness around a motogadget mo.unit blue.
-- Migrated circuits in controlled stages, validating each through continuity testing.
-- Created wiring tables, circuit diagrams, and component inventories for maintainability.
-
-</section>
-
-<section class="experience-entry" markdown="1">
-
-### [2023–2024] **Cybersecurity / Strategy & Risk Intern** @ **KPMG**
+### **Cybersecurity / Strategy & Risk Intern**
+<div class="career-company">KPMG</div>
 
 - Researched Continuous Monitoring in a Strategy & Risk context, connecting monitoring to governance and assurance.
 - Observed client-facing work and a security maturity assessment in an advisory environment.
-- Explored ServiceNow for security workflow, evidence tracking, and advisory delivery.
-- Translated research into a structured presentation for business stakeholders.
+- Explored ServiceNow and translated research into a structured presentation for business stakeholders.
 
+</div>
 </section>
 
-<section class="experience-entry" markdown="1">
+<section class="career-entry" markdown="1">
+<div class="career-date">2023–2024</div>
+<div class="career-content" markdown="1">
 
-### [2023–2024] **Owner / IT Support Consultant** @ **Avé IT Advies**
+### **Owner / IT Support Consultant**
+<div class="career-company">Avé IT Advies</div>
 
 - Operated a small IT advisory business covering support, web hosting, networking, IoT, and malware removal.
 - Diagnosed devices, home networks, websites, and IoT environments for non-technical customers.
-- Explained security risks in practical language while independently managing planning, administration, and delivery.
+- Explained security risks while independently managing planning, administration, and delivery.
 
+</div>
 </section>
 
-<section class="experience-entry compact-entry" markdown="1">
+<section class="career-entry supporting" markdown="1">
+<div class="career-date">2026–Present</div>
+<div class="career-content" markdown="1">
 
-### [2020–2021] **Information Security Intern, ISO 27001 Re-certification** @ **Merlin Software**
+### **Motorcycle Technician / Lead Builder**
+<div class="career-company">GoNudge</div>
 
-- Supported ISO 27001 re-certification through control, documentation, and audit-evidence review.
-- Conducted a risk assessment and translated certification requirements into practical improvements.
+- Rebuilt a Yamaha XVS 1100 wiring harness around a motogadget mo.unit blue.
+- Validated circuits in controlled stages and documented the system for maintainability.
 
+</div>
 </section>
+</div>
 
-<section class="experience-entry compact-entry" markdown="1">
+### Earlier Experience
 
-### [2020–2021] **Social Media Crisis Trainer** @ **Parcival Crisis**
+<div class="earlier-experience">
+<section markdown="1">
 
-- Prepared 1,000+ messages and injects across three crisis simulations.
-- Simulated real-time information flows and supported ISMS planning and implementation.
+**Information Security Intern** · Merlin Software · 2020–2021
 
+- Supported ISO 27001 re-certification and conducted a practical risk assessment.
 </section>
+<section markdown="1">
 
-<section class="experience-entry compact-entry" markdown="1">
+**Social Media Crisis Trainer** · Parcival Crisis · 2020–2021
 
-### [2017–2023] **IT Support Consultant** @ **uwComputerstudent**
-
-- Supported home users with devices, networks, IoT equipment, malware removal, and safer technology practices.
-- Taught IT skills and explained technical issues in clear, actionable language.
-
+- Prepared 1,000+ injects across three crisis simulations and supported ISMS work.
 </section>
+<section markdown="1">
+
+**IT Support Consultant** · uwComputerstudent · 2017–2023
+
+- Supported and educated home users across devices, networks, IoT, and malware removal.
+</section>
+</div>
 
 ---
 

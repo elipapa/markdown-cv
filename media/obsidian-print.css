@@ -199,17 +199,63 @@ aside p {
   color: #166534;
 }
 
-.experience-entry {
+.career-entry {
+  display: grid;
+  grid-template-columns: 6.2em minmax(0, 1fr);
+  gap: 0.7em;
+  margin-bottom: 0.3em;
   break-inside: avoid-page;
   page-break-inside: avoid;
 }
 
-.experience-entry h3 {
-  margin-top: 0.45em;
+.career-date {
+  padding-top: 0.5em;
+  color: #166534;
+  font-size: 7.5pt;
+  text-align: right;
 }
 
-.experience-entry ul {
+.career-content {
+  padding: 0.25em 0.45em;
+  border-left: 1px solid #d1d5db;
+}
+
+.career-content h3 {
+  margin: 0;
+}
+
+.career-company {
+  color: #1f4e79;
+  font-weight: 700;
+}
+
+.career-content ul {
   margin-top: 0.2em;
+}
+
+.career-impact {
+  color: #166534;
+  font-size: 7.5pt;
+  font-weight: 700;
+}
+
+.earlier-experience {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.45em;
+  margin-bottom: 0.4em;
+}
+
+.earlier-experience section {
+  padding: 0.3em 0.4em;
+  background: #f8fafc;
+  border: 1px solid #d1d5db;
+  break-inside: avoid;
+}
+
+.earlier-experience p,
+.earlier-experience ul {
+  margin: 0 0 0.2em;
 }
 
 .terminal:last-of-type {
