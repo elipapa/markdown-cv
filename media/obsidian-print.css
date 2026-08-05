@@ -10,7 +10,7 @@ html {
 body {
   background: #ffffff;
   color: #1f2933;
-  font-family: 'Fira Code', 'Courier New', monospace;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 8.7pt;
   line-height: 1.32;
   margin: 0;
@@ -84,6 +84,7 @@ h3,
 h4,
 h5,
 h6 {
+  font-family: 'Fira Code', 'Courier New', monospace;
   color: #111827;
   font-weight: 600;
   break-after: avoid-page;
@@ -155,10 +156,7 @@ aside p {
   background: #f8fafc;
   border: 1px solid #d1d5db;
   font-size: 8.2pt;
-}
-
-.contact-command {
-  display: none;
+  font-family: 'Fira Code', 'Courier New', monospace;
 }
 
 .contact-grid {
@@ -198,6 +196,18 @@ aside p {
   display: block;
   color: #166534;
 }
+
+.project-card {
+  margin: 0.35em 0 0.55em;
+  padding: 0.15em 0.45em 0.3em;
+  border: 1px solid #d1d5db;
+  break-inside: avoid-page;
+  page-break-inside: avoid;
+}
+
+.project-card h3 { margin-top: 0.35em; }
+.project-stack { color: #1f4e79; font-family: 'Fira Code', 'Courier New', monospace; font-size: 7.2pt; }
+.project-card pre { margin-bottom: 0.2em; }
 
 .career-entry {
   display: grid;
@@ -241,7 +251,7 @@ aside p {
 
 .earlier-experience {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.45em;
   margin-bottom: 0.4em;
 }
@@ -257,6 +267,23 @@ aside p {
 .earlier-experience ul {
   margin: 0 0 0.2em;
 }
+
+.education-card {
+  position: relative;
+  padding: 0.4em 0.55em;
+  background: #f8fafc;
+  border: 1px solid #d1d5db;
+  break-inside: avoid;
+}
+
+.education-card h3 { margin: 0 7.5em 0.1em 0; }
+.education-school { color: #1f4e79; font-weight: 700; }
+.education-year { position: absolute; top: 0.4em; right: 0.55em; color: #166534; font-family: 'Fira Code', 'Courier New', monospace; font-size: 7.3pt; font-weight: 700; }
+.featured-capability { border-left: 2px solid #1f4e79; }
+.interest-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4em; }
+.interest-grid div { padding: 0.3em 0.4em; background: #f8fafc; border: 1px solid #d1d5db; }
+.interest-grid strong, .interest-grid span { display: block; }
+.interest-grid span { font-size: 7.3pt; }
 
 .terminal:last-of-type {
   display: none;

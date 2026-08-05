@@ -1,7 +1,7 @@
 body {
   background-color: #1e1e1e;
   color: #d4d4d4;
-  font-family: 'Fira Code', 'Courier New', monospace;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   font-size: 16px;
   line-height: 1.6;
   padding: 2em;
@@ -12,6 +12,7 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6 {
+  font-family: 'Fira Code', 'Courier New', monospace;
   font-weight: 600;
   color: #569cd6;
   margin-top: 2em;
@@ -124,18 +125,16 @@ aside p {
   font-size: 0.95em;
 }
 
+.tagline strong { color: #d4d4d4; }
+
 .contact-panel {
   margin: 1em 0;
   padding: 0.8em 1em;
   background: #1b1b1b;
   border: 1px solid #333;
   border-radius: 4px;
-  font-size: 0.9em;
-}
-
-.contact-command {
-  margin-bottom: 0.7em;
-  color: #dcdcaa;
+  font-family: 'Fira Code', 'Courier New', monospace;
+  font-size: 0.86em;
 }
 
 .contact-grid {
@@ -183,8 +182,15 @@ aside p {
 .evidence-strip strong {
   display: block;
   color: #b5cea8;
-  font-size: 1.15em;
+  font-family: 'Fira Code', 'Courier New', monospace;
+  font-size: 1.25em;
 }
+
+.project-card { margin: 1em 0 1.4em; padding: 0.2em 1em 0.8em; background: #202020; border: 1px solid #303030; border-radius: 4px; }
+.project-card.featured-project { border-left: 3px solid #569cd6; }
+.project-card h3 { margin-top: 0.8em; }
+.project-stack { margin: -0.15em 0 0.7em; color: #9cdcfe; font-family: 'Fira Code', 'Courier New', monospace; font-size: 0.76em; }
+.project-card pre { color: #d4d4d4; }
 
 .career-timeline {
   position: relative;
@@ -224,7 +230,8 @@ aside p {
 .career-date {
   padding-top: 0.9em;
   color: #b5cea8;
-  font-size: 0.78em;
+  font-family: 'Fira Code', 'Courier New', monospace;
+  font-size: 0.86em;
   text-align: right;
 }
 
@@ -236,8 +243,11 @@ aside p {
 }
 
 .career-entry.featured .career-content {
+  background: #232323;
   border-left: 3px solid #569cd6;
 }
+
+.career-entry:not(.featured):not(.supporting) .career-content { background: transparent; }
 
 .career-entry.supporting .career-content {
   background: transparent;
@@ -266,13 +276,14 @@ aside p {
   padding: 0.25em 0.5em;
   color: #b5cea8;
   background: #1b1b1b;
+  border: 1px solid #416b46;
   border-radius: 3px;
   font-size: 0.82em;
 }
 
 .earlier-experience {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.75em;
   margin: 0.7em 0 1.3em;
 }
@@ -293,6 +304,17 @@ aside p {
   margin: 0;
   padding-left: 1.25em;
 }
+
+.education-card { position: relative; margin: 1em 0; padding: 1em 1.1em; background: #202020; border: 1px solid #303030; border-left: 3px solid #569cd6; border-radius: 4px; }
+.education-card h3 { margin: 0 8em 0.15em 0; color: #d4d4d4; }
+.education-school { margin-bottom: 0.7em; color: #4fc1ff; }
+.education-year { position: absolute; top: 1em; right: 1em; padding: 0.25em 0.5em; color: #b5cea8; background: #1b1b1b; border: 1px solid #416b46; border-radius: 3px; font-family: 'Fira Code', 'Courier New', monospace; font-size: 0.76em; }
+.featured-capability { border-left: 3px solid #569cd6; }
+.interest-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75em; margin: 1em 0; }
+.interest-grid div { padding: 0.8em; background: #202020; border: 1px solid #303030; border-radius: 4px; }
+.interest-grid strong, .interest-grid span { display: block; }
+.interest-grid strong { margin-bottom: 0.35em; color: #b5cea8; font-family: 'Fira Code', 'Courier New', monospace; font-size: 0.86em; }
+.interest-grid span { color: #b8b8b8; font-size: 0.84em; }
 
 em {
   font-style: italic;
@@ -423,7 +445,10 @@ strong {
   color: #9cdcfe !important;
 }
 
-.highlight .s,
+.highlight .s {
+  color: #d4d4d4 !important;
+}
+
 .highlight .s1,
 .highlight .s2 {
   color: #ce9178 !important;
@@ -460,15 +485,23 @@ strong {
   #content { padding: 0 1em 1em; }
   .group-container { column-count: 1 !important; }
   .terminal-title { visibility: hidden; }
-  .evidence-strip { grid-template-columns: 1fr; }
-  .contact-grid { grid-template-columns: 1fr; gap: 0.55em; }
-  .career-timeline::before { left: 0.25em; }
-  .career-entry { display: block; padding-left: 1.3em; }
-  .career-entry::before { top: 0.45em; left: 0; }
+  .evidence-strip { grid-template-columns: repeat(3, 1fr); gap: 0.35em; }
+  .evidence-strip span { padding: 0.5em 0.2em; font-size: 0.72em; }
+  .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55em; }
+  .career-timeline::before { display: none; }
+  .career-entry { display: block; padding-left: 0; }
+  .career-entry::before { display: none; }
   .career-date { padding: 0 0 0.35em; text-align: left; }
   .career-content { padding: 0.7em; }
   .earlier-experience { grid-template-columns: 1fr; }
-  pre { padding: 0.65em; font-size: 0.78em; }
+  .education-card h3 { margin-right: 0; }
+  .education-year { position: static; display: inline-block; margin-bottom: 0.6em; }
+  .interest-grid { grid-template-columns: 1fr; }
+  pre { padding: 0.65em; font-size: 0.78em; line-height: 1.55; }
+}
+
+@media screen and (max-width: 440px) {
+  .contact-grid { grid-template-columns: 1fr; }
 }
 
 @keyframes blink {
