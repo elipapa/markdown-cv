@@ -186,6 +186,18 @@ aside p {
   font-size: 1.25em;
 }
 
+.metric-note {
+  margin: -0.65em 0 1.2em;
+  color: #8f8f8f;
+  font-family: 'Fira Code', 'Courier New', monospace;
+  font-size: 0.72em;
+}
+
+.metric-note abbr {
+  text-decoration: none;
+  cursor: help;
+}
+
 .project-card { margin: 1em 0 1.4em; padding: 0.2em 1em 0.8em; background: #202020; border: 1px solid #303030; border-radius: 4px; }
 .project-card.featured-project { border-left: 3px solid #569cd6; }
 .project-card h3 { margin-top: 0.8em; }

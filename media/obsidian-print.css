@@ -197,6 +197,17 @@ aside p {
   color: #166534;
 }
 
+.metric-note {
+  margin: -0.3em 0 0.4em;
+  color: #4b5563;
+  font-family: 'Fira Code', 'Courier New', monospace;
+  font-size: 6.8pt;
+}
+
+.metric-note abbr {
+  text-decoration: none;
+}
+
 .project-card {
   margin: 0.35em 0 0.55em;
   padding: 0.15em 0.45em 0.3em;

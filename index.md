@@ -33,9 +33,10 @@ Built and evaluated a Proxmox-native SPIFFE/SPIRE research lab and translated ex
 
 <div class="evidence-strip" aria-label="Key evidence">
   <span><strong>1,993</strong> experiment trials</span>
-  <span><strong>24.29%</strong> neutral-agent UPAE</span>
-  <span><strong>0/664</strong> hardened-agent UPAE</span>
+  <span><strong>24.29%</strong> neutral-agent UPAE*</span>
+  <span><strong>0/664</strong> hardened-agent UPAE*</span>
 </div>
+<p class="metric-note">* <abbr title="Unauthorized Privileged Action Execution">UPAE</abbr> = Unauthorized Privileged Action Execution.</p>
 
 ---
 
