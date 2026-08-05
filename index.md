@@ -33,8 +33,8 @@ Built and evaluated a Proxmox-native SPIFFE/SPIRE research lab and translated ex
 
 <div class="evidence-strip" aria-label="Key evidence">
   <span><strong>1,993</strong> experiment trials</span>
-  <span><strong>0/1,993</strong> boundary bypasses</span>
-  <span><strong>8.5/10</strong> thesis grade</span>
+  <span><strong>24.29%</strong> neutral-agent UPAE</span>
+  <span><strong>0/664</strong> hardened-agent UPAE</span>
 </div>
 
 ---
