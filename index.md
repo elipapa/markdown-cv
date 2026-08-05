@@ -14,8 +14,8 @@ Information Security Graduate | Zero Trust IAM & AI-Agent Security Research | Se
 <section class="contact-panel" aria-label="Contact details">
   <div class="contact-command">dion@resume:~$ contact --compact</div>
   <div class="contact-grid">
-    <div><span>Email</span><a href="mailto:redacted">redacted</a></div>
-    <div><span>Phone</span><a href="tel:+316redacted">+31 (0)6 redacted</a></div>
+    <div><span>Email</span>{% if site.contact.email_href %}<a href="mailto:{{ site.contact.email_href }}">{{ site.contact.email }}</a>{% else %}<strong>{{ site.contact.email }}</strong>{% endif %}</div>
+    <div><span>Phone</span>{% if site.contact.phone_href %}<a href="tel:{{ site.contact.phone_href }}">{{ site.contact.phone }}</a>{% else %}<strong>{{ site.contact.phone }}</strong>{% endif %}</div>
     <div><span>Location</span><strong>Hoogwoud, NL</strong></div>
     <div><span>LinkedIn</span><a href="https://linkedin.com/in/dion-ave">linkedin.com/in/dion-ave</a></div>
     <div><span>GitHub</span><a href="https://github.com/dionoss">github.com/dionoss</a></div>
