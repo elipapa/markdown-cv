@@ -9,7 +9,11 @@
   <link href="media/{{ site.style }}-print.css" type="text/css" rel="stylesheet" media="print">
 </head>
 <body>
-  <main id="main">
+  <main id="main" class="cols-{{ site.columns | default: 1 }}">
+    <div class="terminal-chrome" aria-hidden="true">
+      <span class="terminal-dots"><i></i><i></i><i></i></span>
+      <span class="terminal-title">dion@resume: ~ — zsh</span>
+    </div>
     <div id="content">
       {{ content }}
     </div>

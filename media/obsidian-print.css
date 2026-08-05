@@ -40,6 +40,44 @@ body * {
   width: 100%;
 }
 
+.terminal-chrome {
+  display: none;
+}
+
+.group-container {
+  margin: 0.45em 0 0.75em;
+  break-inside: avoid-page;
+  page-break-inside: avoid;
+}
+
+.cols-2 .group-container {
+  column-count: 2;
+  column-gap: 1.5em;
+  column-fill: auto;
+}
+
+.group {
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 0.55em;
+  padding: 0.4em 0.55em;
+  background: #f8fafc;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.group p:first-child,
+.group ul {
+  margin-top: 0;
+}
+
+.group p:last-child,
+.group ul:last-child {
+  margin-bottom: 0;
+}
+
 h1,
 h2,
 h3,
@@ -97,6 +135,18 @@ hr {
   border: none;
   border-top: 1px solid #e5e7eb;
   margin: 0.8em 0;
+}
+
+aside {
+  margin: 0.45em 0 0.75em;
+  padding: 0.4em 0.55em;
+  color: #374151;
+  background: #f8fafc;
+  border-left: 2px solid #1f4e79;
+}
+
+aside p {
+  margin: 0;
 }
 
 code,
