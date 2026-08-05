@@ -127,6 +127,8 @@ governance:
 </div>
 </section>
 
+<h2 class="print-continuation">&gt;_ Experience — continued</h2>
+
 <section class="career-entry" markdown="1">
 <div class="career-date">2023–2024</div>
 <div class="career-content" markdown="1">

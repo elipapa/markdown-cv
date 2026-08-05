@@ -209,6 +209,10 @@ aside p {
   margin: 1.2em 0 1.6em;
 }
 
+.print-continuation {
+  display: none;
+}
+
 .career-timeline::before {
   position: absolute;
   top: 0.5em;
@@ -543,8 +547,8 @@ strong {
   body {
     margin: 0;
     padding: 0;
-    font-size: 10px;
-    line-height: 1.4;
+    font-size: 9.4px;
+    line-height: 1.36;
   }
 
   #main {
@@ -574,7 +578,7 @@ strong {
   h3 { margin-top: 0.7em; }
   hr { margin: 1em 0; }
   aside { margin: 0.6em 0; padding: 0.55em 0.75em; }
-  pre { margin: 0.55em 0; padding: 0.55em 0.7em; font-size: 0.76em; line-height: 1.32; }
+  pre { margin: 0.45em 0; padding: 0.5em 0.65em; font-size: 0.78em; line-height: 1.28; }
 
   .terminal-chrome {
     min-height: 2em;
@@ -601,8 +605,18 @@ strong {
   .project-card { margin: 0.6em 0 0.8em; padding: 0.1em 0.75em 0.5em; }
   .project-stack { margin-bottom: 0.4em; }
   .career-timeline { margin: 0.7em 0 0.9em; }
-  .career-entry { margin-bottom: 0.55em; }
-  .career-content { padding: 0.45em 0.7em; }
+  .print-continuation {
+    position: relative;
+    z-index: 1;
+    display: block;
+    margin: 0 0 0.55em;
+    padding: 0.25em 0;
+    background: #1e1e1e;
+    break-before: page;
+    page-break-before: always;
+  }
+  .career-entry { margin-bottom: 0.35em; }
+  .career-content { padding: 0.35em 0.6em; }
   .career-content ul { margin-top: 0.25em; }
   .earlier-experience { gap: 0.45em; margin-bottom: 0.7em; }
   .education-card { margin: 0.6em 0; padding: 0.65em 0.8em; }
@@ -617,6 +631,11 @@ strong {
 
   .terminalprint {
     display: none;
+  }
+
+  .terminal:last-of-type {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
   }
 }
 
