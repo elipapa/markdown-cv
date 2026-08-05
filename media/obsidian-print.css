@@ -1,6 +1,6 @@
 @page {
   size: A4;
-  margin: 12mm;
+  margin: 9mm;
 }
 
 html {
@@ -11,8 +11,8 @@ body {
   background: #ffffff;
   color: #1f2933;
   font-family: 'Fira Code', 'Courier New', monospace;
-  font-size: 9.5pt;
-  line-height: 1.45;
+  font-size: 8.7pt;
+  line-height: 1.32;
   margin: 0;
   padding: 0;
 }
@@ -53,7 +53,7 @@ body * {
 .cols-2 .group-container {
   column-count: 2;
   column-gap: 1.5em;
-  column-fill: auto;
+  column-fill: balance;
 }
 
 .group {
@@ -91,7 +91,7 @@ h6 {
 }
 
 h1 {
-  font-size: 16pt;
+  font-size: 15pt;
   border-bottom: 1px solid #d1d5db;
   padding-bottom: 0.2em;
   margin: 0 0 0.5em 0;
@@ -99,14 +99,14 @@ h1 {
 
 h2 {
   color: #1f4e79;
-  font-size: 12.5pt;
-  margin: 1.1em 0 0.35em 0;
+  font-size: 11.5pt;
+  margin: 0.8em 0 0.25em 0;
 }
 
 h3 {
   color: #256029;
-  font-size: 10.5pt;
-  margin: 0.9em 0 0.25em 0;
+  font-size: 9.5pt;
+  margin: 0.65em 0 0.2em 0;
 }
 
 /* Keep each code block with its immediately preceding heading. */
@@ -134,7 +134,7 @@ a[href^="tel"]::after {
 hr {
   border: none;
   border-top: 1px solid #e5e7eb;
-  margin: 0.8em 0;
+  margin: 0.55em 0;
 }
 
 aside {
@@ -147,6 +147,55 @@ aside {
 
 aside p {
   margin: 0;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2em 0.8em;
+  margin: 0.35em 0 0.6em;
+  font-size: 8.2pt;
+}
+
+.contact-links a,
+.contact-links span {
+  white-space: nowrap;
+}
+
+.evidence-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5em;
+  margin: 0.5em 0;
+}
+
+.evidence-strip span {
+  padding: 0.35em;
+  text-align: center;
+  background: #f8fafc;
+  border: 1px solid #d1d5db;
+}
+
+.evidence-strip strong {
+  display: block;
+  color: #166534;
+}
+
+.experience-entry {
+  break-inside: avoid-page;
+  page-break-inside: avoid;
+}
+
+.experience-entry h3 {
+  margin-top: 0.45em;
+}
+
+.experience-entry ul {
+  margin-top: 0.2em;
+}
+
+.terminal:last-of-type {
+  display: none;
 }
 
 code,
@@ -165,8 +214,8 @@ pre {
   background: #f8fafc;
   color: #111827;
   border: 1px solid #d1d5db;
-  font-size: 8.2pt;
-  line-height: 1.32;
+  font-size: 7.4pt;
+  line-height: 1.22;
   padding: 0.45em 0.6em;
   margin: 0.45em 0 0.75em 0;
 
@@ -206,8 +255,8 @@ pre code {
 ul,
 ol {
   padding-left: 1.3em;
-  margin-top: 0.35em;
-  margin-bottom: 0.45em;
+  margin-top: 0.2em;
+  margin-bottom: 0.3em;
 }
 
 li {
@@ -265,8 +314,8 @@ em {
   border: 1px solid #d1d5db;
   border-radius: 4px;
   font-family: 'Fira Code', 'Courier New', monospace;
-  font-size: 8.2pt;
-  line-height: 1.32;
+  font-size: 7.4pt;
+  line-height: 1.22;
   padding: 0.45em 0.6em;
   margin: 0.45em 0 0.75em 0;
 
