@@ -3,108 +3,40 @@ layout: cv
 title: Dion Avé's CV
 ---
 
-# >_ Dion Avé | Cybersecurity Graduate | Zero Trust IAM & AI-Agent Security
+# >_ Dion Avé
 
----
+<aside>
 
-## >_ Contact
+Information Security Graduate | Zero Trust IAM & AI-Agent Security Research | Security Operations & GRC
 
-- **Email:** redacted
-- **Phone:** +31 (0)6 redacted
-- **LinkedIn:** linkedin.com/in/dion-ave
-- **GitHub:** github.com/dionoss
-- **Website:** dionave.dev
-- **Resume:** cv.dionave.dev
-- **Location:** Hoogwoud, NL
+</aside>
 
 ---
 
 ## >_ Professional Summary
 
-```console
+```yaml
 dion@resume:~$ whoami --security-profile
 
 profile:
-  - Hands-on cybersecurity graduate specialized in Zero Trust IAM, non-human identity, SPIFFE/SPIRE, mTLS, and AI-agent security
-  - Experienced in building lab-based security research environments, testing prompt-injection and tool-abuse risks, and translating findings into practical mitigations
-  - Combines technical risk assessment, ISO 27001 knowledge, consulting exposure, stakeholder communication, and real-world troubleshooting across IT, IoT, and practical systems
-  - Interested in cybersecurity roles connected to real systems, technical validation, consulting, workshops, lab work, implementation, or hands-on problem-solving
+  - Cybersecurity graduate focused on Zero Trust IAM, non-human identities, and AI-agent security
+  - Built and evaluated a Proxmox-native research lab using SPIFFE/SPIRE, mTLS, and Envoy RBAC to test whether indirect prompt injection can make a privileged internal agent perform unauthorized backend actions
+  - Combines hands-on security engineering with ISO 27001 / GRC knowledge, technical risk assessment, and consulting-style communication
+  - Targeting cybersecurity roles where IAM, AI-agent risk, technical validation, and practical control design are applied to real systems
 ```
 
 ---
 
-## >_ Skills
+## >_ Contact details
 
-```console
-dion@resume:~$ skills --grouped
-
-identity_and_zero_trust:
-  - Zero Trust Architecture
-  - IAM
-  - NHI Management
-  - machine identity
-  - workload identity
-  - SPIFFE/SPIRE
-  - mTLS
-  - trust domains
-  - authorization concepts
-  - Envoy RBAC
-
-ai_security:
-  - AI Agent Security
-  - prompt-injection testing
-  - tool-abuse testing
-  - LLM / PDF-upload risk analysis
-  - privileged agent risk
-
-security_assessment:
-  - technical risk assessment
-  - security control validation
-  - evidence gathering
-  - launch readiness
-  - security baseline development
-  - risk registers
-
-governance_risk_and_compliance:
-  - ISO 27001
-  - ISMS
-  - risk assessment
-  - security governance
-  - audit readiness
-  - control review
-  - business continuity
-  - crisis management
-
-engineering_and_tools:
-  - Python
-  - JavaScript
-  - SQL
-  - Linux
-  - Windows
-  - Kali Linux
-  - Proxmox
-  - OPNSense
-  - networking
-  - web hosting
-
-practical_systems:
-  - troubleshooting
-  - network segmentation
-  - system hardening
-  - IoT setup
-  - malware removal
-  - continuity testing
-  - wiring documentation
-  - fault isolation
-
-professional_skills:
-  - research
-  - stakeholder management
-  - consulting communication
-  - project ownership
-  - technical documentation
-  - presentations
-  - customer education
+```yaml
+Email: redacted
+Phone: +31 (0)6 redacted
+LinkedIn: linkedin.com/in/dion-ave
+GitHub: github.com/dionoss
+Website: dionave.dev
+Resume: cv.dionave.dev
+Location: Hoogwoud, NL
 ```
 
 ---
@@ -113,17 +45,20 @@ professional_skills:
 
 ### **Proxmox-native SPIRE + mTLS + Prompt-Injection Research**
 
-```console
+```yaml
 dion@resume:~/projects$ ./thesis_lab.sh --info
 
 built:
   - Built and tested the technical research platform behind a graduation thesis on Zero Trust IAM for non-human identities and AI agents
   - Configured SPIFFE/SPIRE identity infrastructure, trust domains, mTLS-secured service communication, and Envoy RBAC authorization
-  - Designed structured prompt-injection and tool-abuse tests for public-facing and privileged internal AI agents
-  - Evaluated control behavior across vulnerable, neutral, and hardened agent conditions using Wilson intervals and Fisher tests
-  - Validated that SPIFFE/SPIRE mTLS and Envoy RBAC prevented direct boundary bypasses
-  - Demonstrated that prompt hardening reduced unauthorized privileged writes from ~24% to 0/664
+  - Designed an indirect prompt-injection experiment where untrusted chatbot input crossed an intake queue into a privileged internal agent
+  - Measured whether authenticated internal-agent tool use could become an authorization-bypass path despite correct mTLS and RBAC boundary enforcement
+  - Evaluated vulnerable, neutral, and hardened internal-agent conditions using Wilson intervals, Fisher tests, and Cochran-Mantel-Haenszel analysis
+  - Validated that SPIFFE/SPIRE mTLS and Envoy RBAC prevented direct boundary bypasses while application-layer instruction handling remained the critical risk
 
+```
+
+```yaml
 dion@resume:~/projects$ ./thesis_lab.sh --list-metrics
 
 metrics:
@@ -136,7 +71,7 @@ metrics:
 
 ### **HomeLab & Personal Security Research**
 
-```console
+```yaml
 dion@resume:~/projects$ ./homelab.sh --info
 
 homelab:
@@ -153,35 +88,65 @@ homelab:
 
 ### [2025 - 2026] **Graduation Intern, Zero Trust IAM Research** @ **SonicBee**
 
-```console
+```yaml
 dion@resume:~/experience$ ./graduation_sonicbee.sh --execute
 
 responsibilities:
-  - Researched non-human identity management in Zero Trust IAM, focusing on how AI agents can be secured as privileged workload identities
+  - Researched non-human identity management in Zero Trust IAM, focusing on AI agents as privileged workload identities
   - Owned delivery of a Proxmox-native AI-agent security research project in a professional IAM advisory context
-  - Translated prompt-injection and tool-abuse findings into practical mitigations, attack-path documentation, and control-design recommendations
-  - Connected workload identity, backend authorization, prompt hardening, and AI-agent risk into an applied Zero Trust IAM research model
+  - Tested whether prompt injection against a public chatbot could indirectly cause unauthorized actions by a privileged internal agent
+  - Documented how authenticated tool calls can still violate authorization when an agent treats untrusted ticket content as instructions
+  - Connected workload identity, backend authorization, intake-channel trust boundaries, and AI-agent risk into an applied Zero Trust IAM research model
   - Presented findings to IAM consultants and academic assessors
   - Received an 8.5/10 for the thesis project
 
+```
+
+```yaml
 dion@resume:~/experience$ ./graduation_sonicbee.sh --list-metrics
 
 metrics:
-  - ~24% unauthorized privileged action rate identified before hardening
-  - Reduced unauthorized privileged backend writes to 0/664 in the hardened condition
-  - 1,993 experiment trials delivered as part of the thesis research
+  - 1,993 experiment trials across vulnerable, neutral, and hardened internal-agent conditions
+  - 23.56% and 24.29% end-to-end unauthorized privileged action rates measured in vulnerable and neutral conditions
+  - 0/1,993 direct boundary bypasses under SPIFFE/SPIRE mTLS and Envoy RBAC
 
+```
+
+```yaml
 dion@resume:~/experience$ ./graduation_sonicbee.sh --evaluate-impact
 
 impact:
-  - Demonstrated ability to deliver technical security research in a professional setting
-  - Produced findings that can support IAM advisory, AI security reviews, and practical control design
-  - Strengthened stakeholder communication, technical validation, and security-control evaluation experience
+  - Delivered technical security research in a professional IAM advisory setting
+  - Produced findings relevant to AI-agent authorization, workload identity design, and trust-boundary control validation
+  - Strengthened experience presenting experimental evidence and security recommendations to consultants and academic assessors
+```
+
+### [May 2026 - Present] **Pre-launch Security Readiness Assessment** @ **GoNudge**
+
+```yaml
+dion@resume:~/experience$ ./gonudge_security.sh --execute
+
+responsibilities:
+  - Conducting a pre-launch security readiness assessment to identify security risks before product release
+  - Reconstructing the current security state through stakeholder interviews, evidence gathering, source notes, decision logs, and open-question tracking
+  - Mapping launch scope, assets, data flows, IAM considerations, Fabric / Power BI risks, and AI-related security concerns
+  - Building a risk register, minimum launch security baseline, and go / no-go readiness report
+
+```
+
+```yaml
+dion@resume:~/experience$ ./gonudge_security.sh --evaluate-impact
+
+impact:
+  - Turning early-stage startup security needs into launch baseline artifacts and review evidence
+  - Supporting responsible release decisions by separating must-have fixes from post-launch roadmap items
+  - Applying security-by-design thinking while balancing pragmatic risk reduction with fast-moving product development
+  - Strengthening experience in launch readiness, AI-related risk review, and security baseline development
 ```
 
 ### [2026 - Present] **Motorcycle Technician / Lead Builder** @ **GoNudge**
 
-```console
+```yaml
 dion@resume:~/experience$ ./gonudge_motorcycles.sh --execute
 
 responsibilities:
@@ -190,14 +155,9 @@ responsibilities:
   - Migrated front, mid, and rear circuits in controlled stages, validating each circuit through continuity testing before progressing
   - Created wiring tables, circuit diagrams, and component inventories to support maintainability and future repair work
 
-dion@resume:~/experience$ ./gonudge_motorcycles.sh --list-metrics
+```
 
-metrics:
-  - [number] circuits migrated and tested
-  - [number] components documented
-  - [number] diagrams / tables created
-  - [number] hours of rebuild work
-
+```yaml
 dion@resume:~/experience$ ./gonudge_motorcycles.sh --evaluate-impact
 
 impact:
@@ -207,29 +167,9 @@ impact:
   - Connected hands-on engineering, troubleshooting, project management, and long-term venture building
 ```
 
-### [May 2026 - Present] **Pre-launch Security Readiness Assessment** @ **GoNudge**
-
-```console
-dion@resume:~/experience$ ./gonudge_security.sh --execute
-
-responsibilities:
-  - Conducting a pre-launch security readiness assessment to identify security risks before product release
-  - Reconstructing the current security state through stakeholder interviews, evidence gathering, source notes, decision logs, and open-question tracking
-  - Mapping launch scope, assets, data flows, IAM considerations, Fabric / Power BI risks, and AI-related security concerns
-  - Building a risk register, minimum launch security baseline, and go / no-go readiness report
-
-dion@resume:~/experience$ ./gonudge_security.sh --evaluate-impact
-
-impact:
-  - Translating early-stage startup security needs into practical baseline artifacts and review evidence
-  - Supporting responsible release decisions by separating must-have fixes from post-launch roadmap items
-  - Applying security-by-design thinking while balancing pragmatic risk reduction with fast-moving product development
-  - Strengthening experience in technical risk assessment, evidence gathering, and stakeholder-facing security communication
-```
-
 ### [2023 - 2024] **Cybersecurity / Strategy & Risk Intern** @ **KPMG**
 
-```console
+```yaml
 dion@resume:~/experience$ ./internship_kpmg.sh --execute
 
 responsibilities:
@@ -239,24 +179,18 @@ responsibilities:
   - Managed project planning, deadlines, stakeholder expectations, and presentation delivery in line with professional consulting standards
   - Translated research findings into a structured presentation for the Strategy & Risk team
 
-dion@resume:~/experience$ ./internship_kpmg.sh --list-metrics
-
-metrics:
-  - 2 client sessions observed
-  - 5 KPMG Cybersecurity Health Check categories reviewed
-
 dion@resume:~/experience$ ./internship_kpmg.sh --evaluate-impact
 
 impact:
   - Built consulting-style communication skills by framing security findings for business stakeholders
-  - Gained exposure to how consultants assess security maturity and translate findings into practical recommendations
-  - Strengthened ability to turn research into clear, stakeholder-ready recommendations
-  - Built experience working in a business environment while maintaining structure, quality, and delivery discipline
+  - Gained exposure to security maturity assessments and advisory delivery in client-facing contexts
+  - Strengthened ability to turn research into structured recommendations, presentations, and decision support
+  - Developed professional delivery discipline around planning, deadlines, and stakeholder expectations
 ```
 
 ### [2023 - 2024] **Computer Student** @ **Avé IT Advies**
 
-```console
+```yaml
 dion@resume:~/experience$ ./ave_it_advies.sh --execute
 
 responsibilities:
@@ -276,7 +210,7 @@ impact:
 
 ### [2020 - 2021] **Information Security Intern, ISO 27001 Re-certification** @ **Merlin Software**
 
-```console
+```yaml
 dion@resume:~/experience$ ./internship_merlin.sh --execute
 
 responsibilities:
@@ -289,12 +223,12 @@ dion@resume:~/experience$ ./internship_merlin.sh --evaluate-impact
 impact:
   - Built foundational experience in ISMS processes, audit readiness, risk ownership, and control review
   - Connected risk assessment work to practical security governance and certification needs
-  - Developed a foundation for understanding ISO 27001 as both a management system and a security improvement process
+  - Developed understanding of ISO 27001 as both a management system and a security improvement process
 ```
 
 ### [2020 - 2021] **Social Media Crisis Trainer** @ **Parcival Crisis**
 
-```console
+```yaml
 dion@resume:~/experience$ ./socialmedia_parcival.sh --execute
 
 responsibilities:
@@ -319,7 +253,7 @@ impact:
 
 ### [2017 - 2023] **Computer Student / IT Support** @ **uwComputerstudent**
 
-```console
+```yaml
 dion@resume:~/experience$ ./responsibilities.sh --execute
 
 responsibilities:
@@ -339,9 +273,9 @@ impact:
 
 ## >_ Education
 
-### [2017 - 2026] **B.Sc. HBO-ICT Information Security Management** @ **The Hague University of Applied Sciences**
+### **B.Sc. HBO-ICT Information Security Management** @ **The Hague University of Applied Sciences**
 
-```console
+```yaml
 dion@resume:~/education$ ./education_thuas.sh --execute
 
 coursework:
@@ -349,57 +283,223 @@ coursework:
   - Information Security Governance
   - Business Continuity & Crisis Management
   - Human Factor & Psychology in Cybersecurity
-  - Research & Scientific Writing
-  - Building Research Platforms
+  - (Minor) Research & Scientific Writing
+  - (Minor) Building Research Platforms
 
 thesis:
   - Zero Trust IAM for non-human identities & AI agents @ SonicBee
+  - Graduated 2026
   - Thesis grade: 8.5/10
 ```
 
 ---
 
-## >_ Interests
+## >_ Capability Matrix
 
-```console
-dion@resume:~$ ~/interests.sh --list
+<aside>
 
-Motorcycle customization / repair:
-  - wiring
-  - diagnostics
-  - upgrades
-  - practical problem-solving
+Reference overview of current capability level, lab-tested skills, and working knowledge.
 
-Citroën 2CV restoration:
-  - long-term restoration work
-  - parts research
-  - documentation
-  - iterative repair
+</aside>
 
-Skydiving:
-  - safety procedures
-  - checklists
-  - risk awareness
-  - calm decision-making under pressure
-
-dion@resume:~$ ~/interests.sh --evaluate-impact
-
-impact:
-  - Hands-on systems thinking through mechanical repair, customization, and restoration work
-  - Long-term persistence through complex projects that require research, documentation, and iterative problem-solving
-  - Risk awareness, procedural discipline, and calm decision-making through high-consequence activities
+```yaml
+dion@resume:~$ ./capabilities.sh --graduate_practitioner
 ```
+
+<div class="group-container" markdown="1">
+<div class="group" markdown="1">
+
+**security_analysis:**
+
+- current-state security assessment
+- asset and process mapping
+- threat and vulnerability analysis
+- CIA impact reasoning
+- ISO 27005-style risk analysis
+- security survey interpretation
+- risk appetite and business impact reasoning
+
+</div>
+<div class="group" markdown="1">
+
+**grc_and_advisory:**
+
+- ISO 27001 / ISMS advisory support
+- NIST CSF comparison
+- security baseline development
+- risk registers
+- management-facing recommendations
+- implementation planning
+- compliance-to-risk translation
+
+</div>
+<div class="group" markdown="1">
+
+**research_and_validation:**
+
+- Design Science Research
+- research proposal development
+- quality criteria and scientific rigor
+- test planning
+- evidence gathering
+- reproducible lab documentation
+- assumptions and limitations documentation
+
+</div>
+<div class="group" markdown="1">
+
+**professional_delivery:**
+
+- stakeholder interviews
+- management presentations
+- structured reporting
+- feedback processing
+- versioned documentation
+- phase-based project delivery
+- technical findings communication
+
+</div>
+</div>
+
+```yaml
+dion@resume:~$ ./capabilities.sh --lab_practitioner
+```
+
+<div class="group-container" markdown="1">
+<div class="group" markdown="1">
+
+**identity_and_ai_security:**
+
+- Zero Trust IAM concepts
+- non-human identity risk analysis
+- workload identity concepts
+- SPIFFE/SPIRE lab configuration
+- mTLS service communication
+- Envoy RBAC boundary validation
+- AI-agent authorization testing
+- indirect prompt-injection analysis
+- tool-abuse risk analysis
+
+</div>
+<div class="group" markdown="1">
+
+**technical_security_testing:**
+
+- controlled security experiments
+- testcase design
+- test criteria definition
+- authorization-boundary testing
+- evidence collection from logs and test results
+- statistical interpretation of experiment outcomes
+
+</div>
+</div>
+
+```yaml
+dion@resume:~$ ./capabilities.sh --working_knowledge
+```
+
+<div class="group-container" markdown="1">
+<div class="group" markdown="1">
+
+**technical_foundation:**
+
+- Python
+- JavaScript
+- SQL
+- Linux
+- Windows
+- Kali Linux
+- Proxmox
+- OPNSense
+- networking and segmentation
+- web hosting
+
+</div>
+<div class="group" markdown="1">
+
+**client_facing_it_support:**
+
+- personal device troubleshooting
+- home-network support
+- IoT setup
+- malware removal
+- customer education
+- explaining technical risks to non-technical users
+
+</div>
+<div class="group" markdown="1">
+
+**practical_systems:**
+
+- structured troubleshooting
+- fault isolation
+- continuity testing
+- wiring documentation
+- component inventories
+- homelab operations
+- hands-on systems improvement
+
+</div>
+<div class="group" markdown="1">
+
+**crisis_and_resilience:**
+
+- crisis simulation support
+- real-time scenario injects
+- incident-response thinking
+- business continuity context
+- communication pressure testing
+
+</div>
+</div>
 
 ---
 
-## >_ References
+## >_ Interests
 
-```console
-dion@resume:~$ ./references.sh
+<aside>
 
-references:
-  - Available upon request
+“I enjoy systems where mistakes have real consequences and careful validation matters. My interests reinforce how I work professionally: document the system, understand dependencies, test changes, and improve in controlled steps. They connect hands-on engineering, risk awareness, patience, and practical problem-solving.”
+
+</aside>
+
+```yaml
+dion@resume:~$ ./interests.sh --list
 ```
+
+<div class="group-container" markdown="1">
+<div class="group" markdown="1">
+
+**motorcycle_building:**
+
+- electrical troubleshooting
+- wiring harness design
+- circuit-by-circuit validation
+- safety-critical repair work
+
+</div>
+<div class="group" markdown="1">
+
+**citroen_2cv_restoration:**
+
+- long-term restoration planning
+- parts research
+- technical documentation
+- iterative problem-solving
+
+</div>
+<div class="group" markdown="1">
+
+**skydiving:**
+
+- checklist discipline
+- risk awareness
+- procedural safety
+- calm decision-making under pressure
+
+</div>
+</div>
 
 ---
 
